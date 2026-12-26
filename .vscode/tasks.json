@@ -1,0 +1,141 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Kiểm tra dữ liệu thí điểm",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-X",
+        "utf8",
+        "-m",
+        "src.cli",
+        "--mode",
+        "validate",
+        "--data",
+        "data/pilot_hr"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "2. So sánh BM25 thí điểm",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-X",
+        "utf8",
+        "-m",
+        "src.cli",
+        "--data",
+        "data/pilot_hr",
+        "--k",
+        "5"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Xuất báo cáo BM25 thí điểm",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-X",
+        "utf8",
+        "-m",
+        "src.cli",
+        "--mode",
+        "evaluate",
+        "--data",
+        "data/pilot_hr",
+        "--k",
+        "5",
+        "--output",
+        "artifacts/pilot_hr"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "4. Chạy kiểm thử",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "5. Tạo môi trường neural Python 3.11",
+      "type": "process",
+      "command": "py",
+      "args": [
+        "-3.11",
+        "-m",
+        "venv",
+        ".venv"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "6. Cài thư viện neural",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "pip",
+        "install",
+        "-r",
+        "requirements-neural.txt"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "7. So sánh đủ bốn phương pháp",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-X",
+        "utf8",
+        "-m",
+        "src.cli",
+        "--mode",
+        "evaluate",
+        "--data",
+        "data/pilot_hr",
+        "--neural",
+        "--k",
+        "5",
+        "--output",
+        "artifacts/neural"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": "2026.12.06",
+  "as_of": "2026-12-06",
+  "category_count": 120,
+  "title": "Danh mục đối chiếu đa lĩnh vực doanh nghiệp — mốc 06/12/2026",
+  "scope": "120 chủ đề cân đối thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế, Kế toán & Hóa đơn, Doanh nghiệp & Quản trị, Dữ liệu & An toàn thông tin, Đấu thầu, Mua sắm & Đầu tư, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+  "update_mode": "Curated official-source snapshot, manual updates; not a live legal feed",
+  "review_status": "Source-checked summaries; pending independent legal review",
+  "upcoming": [
+    {
+      "title": "Lương tối thiểu mới theo Nghị định 399/2026/NĐ-CP",
+      "effective_date": "2027-01-01",
+      "related_ids": [
+        "VN-HR-010"
+      ],
+      "source_url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-ngay-03-11-2026-102261103185623627.htm",
+      "note": "Đã ban hành; chưa dùng mức năm 2027 cho lượt rà soát tại mốc 06/12/2026."
+    },
+    {
+      "title": "Hết chuyển tiếp hợp đồng điện tử theo Nghị quyết 44/2026/NQ-CP",
+      "effective_date": "2027-01-01",
+      "related_ids": [
+        "VN-HR-011"
+      ],
+      "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/44_2026_nq-cp_30102026_1-signed.signed.pdf",
+      "note": "Cần cập nhật điều kiện giao kết từ 01/01/2027."
+    },
+    {
+      "title": "Lộ trình tuổi nghỉ hưu năm 2027",
+      "effective_date": "2027-01-01",
+      "related_ids": [
+        "VN-HR-016"
+      ],
+      "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/11/135.signed.pdf",
+      "note": "Nam 61 tuổi 09 tháng, nữ 57 tuổi 04 tháng trong điều kiện bình thường."
+    },
+    {
+      "title": "Luật sửa đổi 52/2026/QH16",
+      "effective_date": "2027-03-01",
+      "related_ids": [
+        "VN-HR-001"
+      ],
+      "source_url": "https://media.bcy.gov.vn/tw-bancoyeu/1/FileVanBanChiDao/Lu%E1%BA%ADt-52-2026-QH16.pdf",
+      "note": "Ban hành 21/11/2026; sửa Điều 112 và các điều khác. Chưa áp dụng cho thời điểm năm 2026."
+    }
+  ],
+  "source_ids": [
+    "bll_2026",
+    "bhxh_2026",
+    "luong_2026",
+    "luong_2024",
+    "dan_so_2025",
+    "giao_duc_nghe_2025",
+    "du_lieu_ca_nhan_2025",
+    "hd_dien_tu_2025",
+    "hd_chuyen_tiep_2026",
+    "nghi_huu_2020",
+    "luat_sua_doi_2026",
+    "thue_hddt_2025",
+    "thue_gtgt_2024",
+    "ke_toan_2015",
+    "gddt_2023",
+    "anm_2022",
+    "ldn_2020",
+    "bvntd_2023",
+    "khuyen_mai_2024",
+    "shtt_2022",
+    "ltm_2005",
+    "blds_2015",
+    "atvsld_2015",
+    "pccc_2024",
+    "bvmt_2020",
+    "pctn_2018",
+    "dau_thau_2023",
+    "dau_tu_2020",
+    "canh_tranh_2018",
+    "thue_tndn_2020",
+    "ldn_2025",
+    "dkdn_2025",
+    "thue_tndn_2025",
+    "gdlk_2025",
+    "ke_toan_2024",
+    "dau_thau_2025",
+    "dau_tu_2024",
+    "du_lieu_2024",
+    "cncns_2025",
+    "quang_cao_2025",
+    "chat_luong_2025",
+    "viec_lam_2025",
+    "bvmt_2025",
+    "khi_nha_kinh_2025"
+  ],
+  "next_refresh_before": "2027-01-01"
+}

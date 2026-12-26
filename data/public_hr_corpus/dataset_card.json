@@ -1,0 +1,39 @@
+{
+  "name": "Public HR research corpus ? PVN 2020 draft only",
+  "version": "0.2-public-weak-label",
+  "created_on": "2026-12-01",
+  "legal_change_count": 120,
+  "passage_count": 167,
+  "annotation_pair_count": 40080,
+  "source_law_synthetic": false,
+  "internal_passages_synthetic": false,
+  "source_document_count": 1,
+  "source_status": "Publicly available draft; adoption and effective status unverified",
+  "annotation_status": "Weak suggestions; unchanged user reviews preserved",
+  "qrels_present": false,
+  "limitations": [
+    "This is one public draft from 2020, not the user's actual company policies and not an adopted/current policy.",
+    "The weak labeler uses topic phrase dictionaries plus BM25 rank; labels are noisy candidates, not ground truth.",
+    "Negative labels mean no strong lexical evidence in this source, not a legal finding that the passage is irrelevant.",
+    "15 chủ đề được chọn; không phải toàn bộ pháp luật lao động hoặc kết luận hiệu lực tự động.",
+    "25 chủ đề được chọn; không phải toàn bộ pháp luật lao động hoặc kết luận hiệu lực tự động.",
+    "37 chủ đề thuộc 4 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị); không phải toàn bộ hệ thống pháp luật.",
+    "49 chủ đề thuộc 7 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "49 chủ đề thuộc 7 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "49 chủ đề thuộc 7 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "56 chủ đề thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường, Đấu thầu, Mua sắm & Đầu tư); không phải toàn bộ hệ thống pháp luật.",
+    "120 chủ đề cân đối thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế, Kế toán & Hóa đơn, Doanh nghiệp & Quản trị, Dữ liệu & An toàn thông tin, Đấu thầu, Mua sắm & Đầu tư, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "120 chủ đề cân đối thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế, Kế toán & Hóa đơn, Doanh nghiệp & Quản trị, Dữ liệu & An toàn thông tin, Đấu thầu, Mua sắm & Đầu tư, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "120 chủ đề cân đối thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế, Kế toán & Hóa đơn, Doanh nghiệp & Quản trị, Dữ liệu & An toàn thông tin, Đấu thầu, Mua sắm & Đầu tư, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật."
+  ],
+  "preprocessing_note": "Removed first ten table-of-contents passages; normalized extracted text to Unicode NFC.",
+  "weak_label_counts": {
+    "0": 36935,
+    "uncertain": 2927,
+    "1": 218
+  },
+  "confidence_semantics": "Heuristic score bands, not calibrated probabilities.",
+  "annotation_method": "WEAK_LABELER_RULES_BM25_V2",
+  "catalog_version": "2026.12.06",
+  "catalog_checked_on": "2026-12-06"
+}

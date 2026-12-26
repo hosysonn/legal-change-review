@@ -1,0 +1,14 @@
+{
+  "encoder_model": "BAAI/bge-m3",
+  "encoder_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "device": "cpu",
+  "batch_size": 2,
+  "max_length": 512,
+  "threads": 2,
+  "embedding_cache": "data/neural_cache",
+  "status": "web_hybrid_integration_verified",
+  "smoke_seconds": 177.762,
+  "web_max_length": 512,
+  "last_verification": "2026-12-06",
+  "model_lifecycle": "one_review_per_process"
+}

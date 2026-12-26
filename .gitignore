@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+artifacts/*
+!artifacts/benchmark_4methods.json
+*.log
+.tools/
+dist/
+docs/
+scripts/build_hust_slides.py
+
+# Local HR source files and extracted confidential passages
+private_hr_docs/
+data/real_hr/
+
+data/*.sqlite3*
+
+# Separate confidential company workspaces
+company_hr_docs/
+data/company_hr/
+
+# Optional local neural runtime and derived document vectors
+.venv-neural/
+data/neural_cache/
+
+# Local backups can include private review history
+**/backups/
+
+# Private snapshots and local semantic worker jobs
+data/neural_jobs/

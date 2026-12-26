@@ -1,0 +1,34 @@
+{
+  "name": "Bộ HR mô phỏng mở rộng cho truy hồi thay đổi pháp luật",
+  "version": "0.1-expanded-pilot",
+  "created_on": "2026-12-01",
+  "legal_change_count": 120,
+  "passage_count": 500,
+  "annotation_pair_count": 120000,
+  "source_law_synthetic": false,
+  "internal_passages_synthetic": true,
+  "annotation_status": "Weak suggestions; unchanged user reviews preserved",
+  "qrels_present": false,
+  "split": "pilot",
+  "limitations": [
+    "500 passages are synthetic, not real company policies",
+    "Labels follow synthetic topic assignment; no independent adjudication",
+    "Eight changes come from a single 2012-to-2019 labor-code pair",
+    "15 chủ đề được chọn; không phải toàn bộ pháp luật lao động hoặc kết luận hiệu lực tự động.",
+    "25 chủ đề được chọn; không phải toàn bộ pháp luật lao động hoặc kết luận hiệu lực tự động.",
+    "37 chủ đề thuộc 4 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị); không phải toàn bộ hệ thống pháp luật.",
+    "49 chủ đề thuộc 7 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "49 chủ đề thuộc 7 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "56 chủ đề thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế & Hóa đơn, Dữ liệu & An toàn thông tin, Doanh nghiệp & Quản trị, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường, Đấu thầu, Mua sắm & Đầu tư); không phải toàn bộ hệ thống pháp luật.",
+    "120 chủ đề cân đối thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế, Kế toán & Hóa đơn, Doanh nghiệp & Quản trị, Dữ liệu & An toàn thông tin, Đấu thầu, Mua sắm & Đầu tư, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "120 chủ đề cân đối thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế, Kế toán & Hóa đơn, Doanh nghiệp & Quản trị, Dữ liệu & An toàn thông tin, Đấu thầu, Mua sắm & Đầu tư, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật.",
+    "120 chủ đề cân đối thuộc 8 lĩnh vực (Lao động & Nhân sự, Thuế, Kế toán & Hóa đơn, Doanh nghiệp & Quản trị, Dữ liệu & An toàn thông tin, Đấu thầu, Mua sắm & Đầu tư, Thương mại & Người tiêu dùng, Sở hữu trí tuệ & Hợp đồng, ATVSLĐ, PCCC & Môi trường); không phải toàn bộ hệ thống pháp luật."
+  ],
+  "catalog_version": "2026.12.06",
+  "catalog_checked_on": "2026-12-06",
+  "weak_label_counts": {
+    "1": 388,
+    "0": 114734,
+    "uncertain": 4878
+  }
+}

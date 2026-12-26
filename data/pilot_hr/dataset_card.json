@@ -1,0 +1,22 @@
+{
+  "name": "Nghỉ Quốc khánh — thí điểm truy hồi thay đổi lịch sử",
+  "version": "0.1",
+  "created_on": "2026-12-01",
+  "purpose": "Kiểm tra pipeline và quy trình gán nhãn; chưa dùng để kết luận giả thuyết nghiên cứu",
+  "legal_change_count": 1,
+  "passage_count": 12,
+  "positive_pairs": 4,
+  "negative_pairs": 8,
+  "legal_text_synthetic": false,
+  "internal_documents_synthetic": true,
+  "annotation_policy": "Liên quan nếu đoạn trực tiếp quy định số ngày, lịch nghỉ hoặc ghi nhận lương của kỳ nghỉ Quốc khánh Việt Nam, kể cả khi đoạn đã phù hợp. Chỉ liên quan chủ đề chung không đủ.",
+  "annotation_status": "Assistant-generated draft; no independent human annotator yet",
+  "split_policy": "Toàn bộ ca là pilot. Không tách một nhóm sửa đổi giữa train/dev/test.",
+  "known_limitations": [
+    "Một truy vấn không đủ cho kiểm định thống kê",
+    "Truy vấn và đoạn mô phỏng do cùng trợ lý soạn, có thiên lệch tác giả",
+    "Chưa đánh giá trên tài liệu doanh nghiệp thật",
+    "Không trích xuất thay đổi tự động",
+    "Phải duyệt lại nhãn và ảnh văn bản gốc trước khi đóng băng dữ liệu nghiên cứu"
+  ]
+}

@@ -1,0 +1,30 @@
+﻿/* Documents open by topic; no long list on initial load. */
+.source-browser-search{position:relative;display:flex;align-items:center;margin:17px 0 14px}
+.source-browser-search svg{position:absolute;left:12px;top:12px;width:17px;height:17px;color:var(--muted);pointer-events:none}
+.source-browser-search input{width:100%;min-width:0;padding-left:38px;min-height:42px}
+.document-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.document-topic{display:grid;grid-template-columns:1fr auto;align-content:start;gap:10px;min-width:0;text-align:left;border:1px solid var(--line);border-radius:13px;background:var(--surface-soft);padding:14px;color:var(--ink);transition:background .2s,border-color .2s}
+.document-topic:hover:not(:disabled){background:var(--surface-hover);border-color:var(--blue)}
+.document-topic.is-active{background:var(--surface-hover);border-color:var(--blue)}
+.document-topic-icon{width:29px;height:29px;border-radius:9px;background:var(--surface);color:var(--blue);display:grid;place-items:center}
+.document-topic-icon svg{width:16px;height:16px}
+.document-topic-count{font-size:20px;line-height:1.4;font-weight:600;font-variant-numeric:tabular-nums}
+.document-topic strong{grid-column:span 2;font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+.document-topic small{grid-column:span 2;font-size:10px;line-height:1.7;color:var(--muted);overflow-wrap:anywhere}
+.source-browser-hint{font-size:11px;line-height:1.8;color:var(--muted);margin:13px 0 0}
+.source-topic-details{margin-top:19px;border-top:1px solid var(--line);padding-top:17px;scroll-margin-top:100px}
+.source-topic-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:8px}
+.source-topic-heading h3{font-size:14px;color:var(--ink);line-height:1.6;margin:0}
+.source-topic-heading h3:focus{outline:none}
+.source-topic-heading p{font-size:11px;line-height:1.7;margin:5px 0 0;color:var(--muted)}
+.source-topic-heading button{font-size:11px;white-space:nowrap}
+.source-topic-details .source-row{padding:13px 0;gap:11px}
+.source-topic-details .source-copy h3{font-size:13px}
+.source-topic-details .document-icon{height:33px;width:30px;flex-shrink:0}
+.source-topic-details .document-icon svg{height:18px;width:18px}
+.source-pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:13px;border-top:1px solid var(--line)}
+.source-pagination>span{font-size:11px;color:var(--muted);text-align:center}
+.source-topic-details[hidden],.source-pagination[hidden],#sourceBrowser[hidden],#sourceEmpty[hidden]{display:none}
+@media(max-width:1200px){.document-topics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:740px){.document-topic{padding:12px;gap:8px}.document-topic-count{font-size:18px}.document-topic small{font-size:9px}.document-topic strong{font-size:11px}.source-pagination .button{min-height:36px;padding:0 10px;font-size:10px}.source-topic-details{scroll-margin-top:140px}}
+

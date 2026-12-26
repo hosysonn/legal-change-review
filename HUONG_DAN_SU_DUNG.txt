@@ -1,0 +1,134 @@
+HƯỚNG DẪN NGAY TRONG ỨNG DỤNG
+Mở http://127.0.0.1:8000/#guide hoặc bấm Hướng dẫn sử dụng dưới Báo cáo đã lưu.
+Tab có 6 bước mở/thu gọn, nút đi đến đúng thao tác, giải thích 3 nhóm kết quả và tìm câu hỏi thường gặp.
+Có thể tìm tab bằng Ctrl+K và nhập “hướng dẫn”. Trên điện thoại, đây là mục thứ 5 ở thanh dưới cùng.
+
+DANH MỤC ĐỐI CHIẾU — PHIÊN BẢN 2026.12.06
+
+App đã có 15 chủ đề. Nhấn Ctrl+F5 sau khi cập nhật để tải lại giao diện.
+Vào Kho tài liệu → mở “Danh mục pháp luật và mốc cập nhật” để xem đủ 15 mục và nguồn.
+Trong Rà soát chính sách, chọn toàn bộ hoặc chỉ các mục cần đối chiếu.
+Quy định đã ban hành nhưng chưa có hiệu lực được để trong “Đã ban hành, sắp áp dụng”.
+Mỗi lượt rà soát và báo cáo đều lưu mốc kiểm tra, phiên bản và nguồn.
+Danh mục cập nhật thủ công; phải cập nhật tiếp trước 01/01/2027.
+Tám ca nghiên cứu lịch sử trong các bộ đánh giá gốc vẫn được giữ để tái lập thí nghiệm.
+
+CẬP NHẬT 06/12/2026 — QUY TRÌNH DOANH NGHIỆP
+
+1) Bấm start-app.cmd để mở http://127.0.0.1:8000.
+2) Vào Kho tài liệu, tạo hoặc chọn công ty. PVN là kho minh họa riêng.
+3) Chọn cả bộ nội quy/quy chế, bấm “Tải lên và phân tích bộ tài liệu”.
+4) Xem từng tệp: đã phân tích / lỗi / chờ xử lý. PDF scan chưa có OCR tự động.
+5) Bấm “Chọn thay đổi để rà soát”. Chọn toàn bộ danh mục hoặc chỉ các thay đổi cần kiểm tra.
+6) Bấm nút rà soát; mở thẻ Liên quan / Cần xem xét thêm / Ít tín hiệu liên quan.
+7) Đọc đoạn nội bộ, vị trí, điều khoản cũ–mới và lý do; ghi chú hoặc sửa nhãn nếu cần.
+8) Xuất CSV hoặc HTML; mở HTML rồi In → Lưu PDF.
+
+Số đếm kết quả là cặp thay đổi–đoạn trong top-k, không phải số đoạn vi phạm.
+Kết quả ghi rõ những truy vấn không tìm được tín hiệu; báo cáo lưu cả danh sách tệp đọc lỗi.
+Danh mục app hiện có 15 chủ đề, kiểm tra nguồn 06/12/2026; nội dung là tóm tắt có nguồn, chưa bao phủ toàn bộ pháp luật.
+Ứng dụng web dùng BM25; không tự nạp BGE-M3 hay fine-tune.
+
+LEGAL REVIEW — BẢN CHẠY CỤC BỘ
+
+XEM KẾT QUẢ THEO 3 NHÓM
+Sau khi rà soát, hệ thống chỉ hiện 3 thẻ có số đếm:
+- Liên quan: có tín hiệu liên quan đến thay đổi.
+- Cần xem xét thêm: cần xác minh thêm; bao gồm kết quả chưa có nhãn.
+- Ít tín hiệu liên quan: chưa thấy tín hiệu từ khóa mạnh.
+Bấm thẻ để xem nội dung đúng nhóm. Mỗi trang tối đa 5 kết quả.
+Dùng Trước/Tiếp để chuyển trang; bấm Thu gọn hoặc bấm lại thẻ đang chọn để đóng nội dung.
+Nhãn đã sửa được cập nhật vào nhóm tương ứng. Báo cáo cũ cũng mở bằng ba thẻ.
+CSV/HTML vẫn xuất toàn bộ lượt rà soát, gồm các nhóm kết quả.
+
+GIAO DIỆN & ĐIỀU HƯỚNG NHANH
+- Nút mặt trăng / mặt trời ở đầu trang đổi giao diện sáng / tối.
+- Ứng dụng nhớ chế độ bạn đã chọn; nếu chưa chọn, dùng thiết lập hệ thống.
+- Bấm Ctrl+K (Windows) hoặc Command+K (macOS) để tìm màn hình hoặc tên kho.
+- Dùng phím lên/xuống và Enter để mở; Escape để đóng bảng chuyển nhanh.
+- Trên điện thoại, thanh điều hướng nằm ở dock dưới cùng.
+- Hiệu ứng tự giảm khi hệ điều hành bật tùy chọn giảm chuyển động.
+
+QUẢN LÝ NHIỀU CÔNG TY
+- Vào Kho tài liệu, nhập tên công ty và bấm “Tạo kho công ty”.
+- Kho vừa tạo được chọn tự động và bắt đầu rỗng, không chứa tài liệu PVN.
+- Chọn nhiều tài liệu → bấm “Tải lên và phân tích bộ tài liệu” trong đúng kho này.
+- Dùng “Kho đang sử dụng” ở đầu trang để chuyển công ty hoặc quay về PVN.
+- Mọi màn hình và báo cáo chỉ hiển thị dữ liệu của kho đang chọn.
+- “Lưu trữ” cất kho đi, giữ nguyên tài liệu, nhãn và báo cáo. Bấm “Khôi phục” rồi chọn lại để dùng tiếp.
+- Kho nội bộ trước đây, nếu có dữ liệu, được nhận diện riêng và giữ nguyên tại chỗ.
+- Trên máy này các kho thuộc cùng người dùng cục bộ; đây chưa phải phân quyền tài khoản nhiều người dùng.
+
+ĐIỀU HƯỚNG GIAO DIỆN MỚI
+
+Ứng dụng có 5 mục điều hướng:
+- Tổng quan (#overview): số liệu kho, phân bố nhãn và báo cáo mới nhất.
+- Rà soát chính sách (#review): thiết lập truy vấn, đọc điều khoản và xem kết quả.
+- Kho tài liệu (#documents): xem nguồn và tải/tách đoạn tài liệu nội bộ.
+- Báo cáo đã lưu (#reports): tìm báo cáo, mở bản lưu và tải CSV/HTML.
+- Hướng dẫn sử dụng (#guide): 6 bước, giải thích kết quả và xử lý vướng mắc.
+
+Dùng thanh điều hướng để chuyển màn hình. Kết quả rà soát và dữ liệu form
+được giữ khi chuyển màn hình trong phiên hiện tại. Khi tải lại trang, mở lại
+báo cáo từ màn Báo cáo đã lưu.
+Đoạn văn dài có nút “Đọc toàn bộ đoạn”; ghi chú và chi tiết nhãn có thể mở rộng.
+Trên điện thoại, cả 5 mục điều hướng được hiển thị ở thanh dưới cùng.
+
+
+1. MỞ ỨNG DỤNG
+Bấm đúp start-app.cmd trong thư mục này.
+Trình duyệt mở http://127.0.0.1:8000.
+Nếu chưa có thư viện đọc PDF, mở terminal tại đây:
+  python -m pip install -r requirements-ingest.txt
+Cần Python 3.10 trở lên. Khi tự khởi động bằng start-app.cmd, giữ cửa sổ terminal để server tiếp tục chạy.
+
+2. CHẠY NGAY VỚI NGUỒN CÔNG KHAI
+Bấm “Rà soát tất cả thay đổi” để rà 15 chủ đề, hoặc chỉ chọn các mục bạn quan tâm.
+Ở Phương pháp tìm kiếm, chọn BM25 (nhẹ) hoặc BM25 + BGE-M3 (ngữ nghĩa).
+Mỗi truy vấn trả tối đa số đoạn bạn chọn theo phương pháp đã chọn.
+BGE-M3 chỉ nạp khi bấm tìm/rà soát; có thể dùng vài GB RAM và cần vài phút ở lần mã hóa mới.
+Bảng tiến độ có nút Dừng BGE-M3. Sau khi xong/dừng, tiến trình mô hình thoát để trả RAM.
+Tải lại trang khi đang chạy sẽ nối lại tiến độ; chọn lại đúng kho nếu dùng tab trình duyệt khác.
+Mỗi lúc chỉ chạy một lượt BGE-M3. Luôn giữ server chạy cho đến khi hoàn tất.
+Cache vector giúp các lượt sau nhanh hơn; mở web hay chuyển trang không tự nạp BGE-M3.
+Đọc điều khoản cũ/mới, đoạn chính sách, từ khớp và lý do nhãn gợi ý.
+Bấm thẻ “Cần xem xét thêm” để xem những đoạn cần đọc thêm, rồi chuyển trang nếu cần.
+
+3. DÙNG TÀI LIỆU CỦA BẠN
+Vào Kho tài liệu, tạo/chọn kho công ty và chọn một hoặc nhiều DOCX/TXT/PDF có văn bản.
+Bấm “Tải lên và phân tích bộ tài liệu”. Xem trạng thái, số đoạn và lỗi riêng cho từng tệp.
+Bấm “Chọn thay đổi để rà soát” khi bộ tài liệu đã sẵn sàng.
+Nếu bị gián đoạn, mở “Xử lý lại tệp đã lưu” để phân tích lại; không cần tải lại tệp.
+App tự tách đoạn và tạo nhãn gợi ý; không cần người gán nhãn hàng loạt để chạy.
+Tệp trích xuất lỗi được báo riêng. PDF scan cần OCR trước.
+Nhập lại sẽ giữ nhãn do bạn sửa nếu nội dung đoạn và truy vấn không đổi.
+Bản dữ liệu trước khi nhập lại được sao lưu ở thư mục backups/ trong kho dữ liệu tương ứng.
+Nếu chưa đọc được tệp nào, dữ liệu trích xuất trước đó được giữ; cần xử lý lỗi trước khi rà soát mới.
+
+4. SỬA VÀ XUẤT KẾT QUẢ
+Nếu muốn sửa gợi ý, nhập ghi chú rồi bấm “Có liên quan”, “Chưa thấy tín hiệu…” hoặc “Cần xem xét thêm”.
+Các nhãn tự sửa vẫn chưa qua rà soát độc lập.
+Các lượt hoàn tất được lưu trong SQLite. Lượt BGE-M3 bị hủy/lỗi không lưu báo cáo dở.
+“Tải CSV”: mở bằng Excel, gồm nguồn, lý do, nhãn và trạng thái rà soát.
+“Báo cáo HTML / PDF”: tải HTML, mở trong trình duyệt và nhấn Ctrl+P → Lưu PDF.
+“Lịch sử báo cáo đã lưu”: xem lại bản kết quả cũ ở chế độ chỉ đọc.
+
+5. PHẠM VI BẢN NÀY
+Corpus công khai gồm 167 đoạn từ MỘT DỰ THẢO nội quy PVN năm 2020.
+Danh mục 15 chủ đề dùng bản hợp nhất và văn bản liên quan được kiểm tra đến 06/12/2026; chưa phải kho cập nhật tự động toàn diện.
+Nhãn từ khóa/BM25 là gợi ý ban đầu; ứng viên ngữ nghĩa mới được đưa vào nhóm cần xem xét.
+Nhãn người dùng đã sửa được giữ. Điểm RRF, BM25 và cosine không phải xác suất liên quan.
+Báo cáo BGE-M3 có revision mô hình, cấu hình, giới hạn token và dấu vân tay dữ liệu.
+Encoder hiện dùng tối đa 256 token mỗi đoạn/truy vấn; BM25 vẫn đọc toàn bộ đoạn.
+Đây là công cụ tìm bằng chứng để đọc đối chiếu; chưa đánh giá độc lập độ chính xác trên corpus doanh nghiệp.
+Chưa huấn luyện hoặc tinh chỉnh mô hình neural trên nhãn chuyên gia.
+Kết quả giúp tìm đoạn cần đọc, không xác nhận vi phạm hay tự quyết định sửa chính sách.
+Dữ liệu xử lý trên máy. Máy chủ mặc định chỉ lắng nghe 127.0.0.1.
+Backend: Python; frontend: HTML/CSS/JavaScript; lưu trữ: SQLite.
+
+6. KIỂM TRA KHI BÀN GIAO
+  python -B -X utf8 -m unittest discover -s tests -v
+  node --check web/app.js
+  node --check web/semantic.js
+  python -X utf8 -m src.cli --mode validate --data data/public_hr_corpus --split pilot
+

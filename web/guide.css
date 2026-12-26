@@ -1,0 +1,67 @@
+﻿/* In-app help uses the same glass surfaces and motion as the working pages. */
+.nav-links a[data-page="guide"]>svg{background:#3d9bd918;color:#549dca}
+.guide-welcome{display:flex;gap:20px;align-items:flex-start;margin-bottom:17px;background:linear-gradient(125deg,var(--surface),var(--surface-soft))}
+.guide-welcome-icon{display:grid;place-items:center;width:48px;height:48px;flex-shrink:0;border-radius:15px;background:var(--surface-hover);color:var(--blue)}
+.guide-welcome-icon svg{width:26px;height:26px}
+.guide-welcome>div{min-width:0;flex:1}
+.guide-welcome h2{font-size:20px;line-height:1.4;letter-spacing:-.4px;margin:0 0 9px}
+.guide-welcome p{font-size:13px;color:var(--muted);line-height:1.85;margin:0 0 10px}
+.guide-welcome .guide-workspace-context{font-size:12px;color:var(--ink)}
+.guide-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.guide-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+.guide-shortcuts button{padding:8px 13px;border:1px solid var(--line);background:var(--surface-soft);border-radius:999px;font-size:11px;color:var(--muted)}
+.guide-shortcuts button:hover{color:var(--blue);background:var(--surface-hover)}
+.guide-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,1fr);gap:22px;margin-bottom:22px;align-items:start}
+#guideStepsTitle,#guideResultsTitle,#guideFaqTitle{scroll-margin-top:100px}
+#guideStepsTitle:focus,#guideResultsTitle:focus,#guideFaqTitle:focus{outline:none}
+.guide-step{border-top:1px solid var(--line)}
+.guide-step>summary{display:flex;gap:12px;align-items:center;padding:18px 0;cursor:pointer;list-style:none}
+.guide-step>summary::-webkit-details-marker{display:none}
+.guide-step-number{display:grid;place-items:center;flex-shrink:0;width:31px;height:31px;border:1px solid var(--line);border-radius:10px;background:var(--surface-soft);font-size:12px;color:var(--muted)}
+.guide-step>summary>span:nth-child(2){min-width:0;flex:1}
+.guide-step strong{font-size:13px;line-height:1.7;font-weight:600}
+.guide-step small{display:block;font-size:11px;line-height:1.8;color:var(--muted);margin-top:3px}
+.guide-step>summary>svg{width:17px;height:17px;color:var(--muted);flex-shrink:0;transition:transform .25s var(--ease)}
+.guide-step[open]>summary>svg{transform:rotate(90deg)}
+.guide-step[open] .guide-step-number{color:var(--blue);background:var(--surface-hover)}
+.guide-step-body{padding:0 0 20px 43px}
+.guide-step-body p,.guide-faq-panel details p{font-size:12px;line-height:1.95;color:var(--muted);margin:0 0 12px}
+.guide-step-body b,.guide-faq-panel details b{color:var(--ink);font-weight:550}
+.guide-step-body .text-button{font-size:12px;text-align:left;white-space:normal}
+.guide-result{display:flex;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.guide-result>span{width:29px;height:29px;flex-shrink:0;display:grid;place-items:center;border-radius:9px;background:var(--surface-soft)}
+.guide-result svg{width:17px;height:17px}
+.guide-result h3{font-size:13px;margin:0 0 6px;line-height:1.7}
+.guide-result p{font-size:12px;color:var(--muted);line-height:1.9;margin:0}
+.guide-result-positive>span{color:#269b7b}.guide-result-uncertain>span{color:#c39337}.guide-result-neutral>span{color:var(--muted)}
+.guide-key-note{border-radius:11px;background:var(--surface-soft);padding:14px;margin:18px 0}
+.guide-key-note b{font-size:12px}.guide-key-note p{font-size:11px;line-height:1.9;color:var(--muted);margin:6px 0 0}
+.guide-results-panel>.text-button{white-space:normal;text-align:left;font-size:11px}
+.guide-faq-search{position:relative;display:flex;align-items:center;max-width:540px;margin-bottom:12px}
+.guide-faq-search svg{position:absolute;left:12px;width:17px;height:17px;color:var(--muted)}
+.guide-faq-search input{width:100%;min-width:0;min-height:42px;padding:10px 12px 10px 39px;border:1px solid var(--line);border-radius:11px;background:var(--surface-soft);color:var(--ink);font:inherit;font-size:12px}
+.guide-faq-panel details{border-top:1px solid var(--line)}
+.guide-faq-panel details>summary{font-size:13px;line-height:1.8;padding:16px 0;color:var(--ink);cursor:pointer}
+.guide-faq-panel details>div{padding:0 12px 17px 18px;max-width:850px}
+.guide-faq-panel details .text-button{font-size:12px}
+.guide-overview-entry{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding:17px 20px}
+.guide-overview-entry>svg{width:22px;height:22px;color:var(--blue);flex-shrink:0}
+.guide-overview-entry>div{flex:1;min-width:0}.guide-overview-entry h2{font-size:13px;margin:0 0 5px}
+.guide-overview-entry p{font-size:11px;color:var(--muted);line-height:1.8;margin:0}
+.journey-steps[data-inactive="true"]::before{opacity:0}
+@media(max-width:1100px){.guide-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:740px){
+  .nav-links{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .nav-links a{min-width:0;font-size:9px}
+  .guide-welcome{gap:12px;padding:18px}
+  .guide-welcome-icon{width:35px;height:35px;border-radius:11px}.guide-welcome-icon svg{width:21px;height:21px}
+  .guide-welcome h2{font-size:17px}.guide-welcome p{font-size:12px}
+  .guide-actions{flex-direction:column}.guide-actions .button{font-size:11px;white-space:normal;text-align:center;padding:8px 12px}
+  .guide-shortcuts{gap:6px;margin-bottom:18px}.guide-shortcuts button{padding:7px 10px;font-size:10px}
+  .guide-layout{gap:18px;margin-bottom:18px}
+  .guide-step>summary{gap:9px;padding:15px 0}.guide-step strong{font-size:12px}.guide-step small{font-size:10px}
+  .guide-step-body{padding-left:0}.guide-step-body p{font-size:12px}
+  .guide-overview-entry{flex-wrap:wrap;padding:15px}.guide-overview-entry>div{flex-basis:calc(100% - 40px)}.guide-overview-entry>.button{margin-left:36px}
+  #guideStepsTitle,#guideResultsTitle,#guideFaqTitle{scroll-margin-top:85px}
+}
+

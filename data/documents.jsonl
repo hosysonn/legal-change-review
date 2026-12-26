@@ -1,0 +1,10 @@
+{"id":"D01","document_id":"P01","title":"Quy trình quản lý hồ sơ","section":"1.1","text":"Hồ sơ loại X được lưu trong 5 năm rồi chuyển sang quy trình tiêu hủy.","synthetic":true}
+{"id":"D02","document_id":"P01","title":"Quy trình quản lý hồ sơ","section":"1.2","text":"Hồ sơ loại Y được lưu trong 10 năm tại kho dữ liệu lưu trữ.","synthetic":true}
+{"id":"D03","document_id":"P01","title":"Quy trình quản lý hồ sơ","section":"1.3","text":"Nhân sự quản lý hồ sơ loại X trong hệ thống lưu trữ của công ty.","synthetic":true}
+{"id":"D04","document_id":"P02","title":"Quy trình đào tạo","section":"2.1","text":"Lịch đào tạo phải được gửi cho nhân viên trước 3 ngày qua email.","synthetic":true}
+{"id":"D05","document_id":"P02","title":"Quy trình đào tạo","section":"2.2","text":"Quản lý kiểm tra phòng học và thiết bị trước buổi đào tạo.","synthetic":true}
+{"id":"D06","document_id":"P02","title":"Quy trình đào tạo","section":"2.3","text":"Lịch họp nhóm được báo trước 7 ngày nếu có thay đổi địa điểm.","synthetic":true}
+{"id":"D07","document_id":"P03","title":"Hướng dẫn nghỉ phép","section":"3.1","text":"Nhân sự gửi xác nhận đơn nghỉ phép cho nhân viên qua email và đóng hồ sơ mà không lưu bản xác nhận.","synthetic":true}
+{"id":"D08","document_id":"P03","title":"Hướng dẫn nghỉ phép","section":"3.2","text":"Đơn nghỉ phép được người quản lý phê duyệt trên phần mềm nội bộ.","synthetic":true}
+{"id":"D09","document_id":"P03","title":"Hướng dẫn nghỉ phép","section":"3.3","text":"Lưu bản xác nhận yêu cầu mua sắm thiết bị văn phòng sau khi gửi email.","synthetic":true}
+{"id":"D10","document_id":"P04","title":"Quy trình mua sắm","section":"4.1","text":"Bộ phận hành chính thu thập báo giá của nhà cung cấp để phê duyệt mua thiết bị.","synthetic":true}

@@ -1,0 +1,38 @@
+{
+  "VN-WAGE-R1": {
+    "verbatim": [
+      "WAGE-NEW-R1"
+    ],
+    "change": [
+      "WAGE-OLD-R1",
+      "WAGE-NEW-R1"
+    ]
+  },
+  "VN-WAGE-R2": {
+    "verbatim": [
+      "WAGE-NEW-R2"
+    ],
+    "change": [
+      "WAGE-OLD-R2",
+      "WAGE-NEW-R2"
+    ]
+  },
+  "VN-WAGE-R3": {
+    "verbatim": [
+      "WAGE-NEW-R3"
+    ],
+    "change": [
+      "WAGE-OLD-R3",
+      "WAGE-NEW-R3"
+    ]
+  },
+  "VN-WAGE-R4": {
+    "verbatim": [
+      "WAGE-NEW-R4"
+    ],
+    "change": [
+      "WAGE-OLD-R4",
+      "WAGE-NEW-R4"
+    ]
+  }
+}

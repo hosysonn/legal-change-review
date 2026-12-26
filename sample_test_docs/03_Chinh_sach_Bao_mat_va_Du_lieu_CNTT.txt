@@ -1,0 +1,13 @@
+CHÍNH SÁCH BẢO MẬT THÔNG TIN VÀ DỮ LIỆU CÁ NHÂN — CÔNG TY ABC
+
+1. Thu thập và lưu trữ hồ sơ ứng viên tuyển dụng
+Phòng Nhân sự thu thập hồ sơ ứng viên gồm CCCD, bằng cấp, lịch sử làm việc và lưu trữ vĩnh viễn trên hệ thống nội bộ để phục vụ tuyển dụng về sau kể cả với ứng viên không trúng tuyển, không cần xin đồng ý bổ sung.
+
+2. Lưu trữ đám mây và chuyển dữ liệu ra nước ngoài
+Dữ liệu khách hàng và dữ liệu nhân sự được đồng bộ tự động lên máy chủ cloud đặt tại Singapore và Hoa Kỳ. Hiện Công ty chưa lập hồ sơ đánh giá tác động xử lý dữ liệu cá nhân (DPIA) và chưa gửi hồ sơ đánh giá tác động chuyển dữ liệu ra nước ngoài.
+
+3. Ứng cứu sự cố lộ lọt dữ liệu và ATTT
+Khi phát hiện sự cố rò rỉ hoặc lộ lọt dữ liệu cá nhân của khách hàng, bộ phận CNTT báo cáo Ban Giám đốc trong vòng 07 ngày làm việc để tự khắc phục nội bộ, chưa có quy trình thông báo cơ quan chuyên trách trong thời hạn 72 giờ.
+
+4. Ký duyệt tài liệu điện tử và an ninh mạng
+Công ty chấp nhận file ảnh chữ ký scan dán vào file Word/PDF làm chữ ký điện tử cho hợp đồng lao động và hợp đồng thương mại. Nhật ký truy cập hệ thống (log) được lưu tối đa 03 tháng rồi tự động xóa để tiết kiệm dung lượng.

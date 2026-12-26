@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "So sánh BM25 thí điểm",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.cli",
+      "args": [
+        "--data",
+        "data/pilot_hr",
+        "--k",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Xuất báo cáo thí điểm",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.cli",
+      "args": [
+        "--mode",
+        "evaluate",
+        "--data",
+        "data/pilot_hr",
+        "--k",
+        "5",
+        "--output",
+        "artifacts/pilot_hr"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Truy hồi đoạn nhân sự theo thay đổi Bộ luật Lao động 2012→2019",
+  "version": "0.3-annotation-ready",
+  "created_on": "2026-12-01",
+  "legal_change_count": 8,
+  "passage_count": 40,
+  "annotation_pair_count": 320,
+  "source_law_synthetic": false,
+  "internal_passages_synthetic": true,
+  "source_old": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-10-2012-qh13-2771-11278?format=pdf",
+  "source_new": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-45-2019-qh14-30232-29070?format=pdf",
+  "effective_date": "2021-01-01",
+  "human_review": "Chưa có chuyên gia pháp lý độc lập duyệt; nhãn AI được coi là annotator theo quyết định của chủ dự án.",
+  "annotation_status": "qrels generated from fully labeled pairs; see CSV for annotator provenance and review status",
+  "qrels_present": true,
+  "split": "pilot",
+  "limitations": [
+    "8 thay đổi cùng một nhóm nguồn, không độc lập thống kê",
+    "40 đoạn mô phỏng, không phải tài liệu doanh nghiệp thật",
+    "Không suy diễn vi phạm từ relevance hoặc điểm tương đồng",
+    "Điều khoản chuyển tiếp Điều 220 cần được xem xét theo từng trường hợp",
+    "AI-generated labels with assistant adjudication; not expert-reviewed ground truth"
+  ],
+  "legal_source_audit": "legal_source_audit.md"
+}

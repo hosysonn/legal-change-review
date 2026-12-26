@@ -1,0 +1,2 @@
+# Optional dependency for PDF text extraction; DOCX and TXT use the Python standard library.
+pypdf>=5.0,<7

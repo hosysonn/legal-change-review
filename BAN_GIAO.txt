@@ -1,0 +1,38 @@
+BẢN BÀN GIAO LEGAL REVIEW — CẬP NHẬT 06/12/2026
+
+Luồng sử dụng:
+Tạo/chọn kho công ty → tải PDF/DOCX/TXT → phân tích → chọn phạm vi và phương pháp
+BM25 hoặc BM25 + BGE-M3 → rà soát → đọc ba nhóm kết quả → sửa nhãn/ghi chú → xuất báo cáo.
+
+Đã tích hợp:
+- Backend Python, frontend HTML/CSS/JS và SQLite; năm màn hình, có Hướng dẫn sử dụng.
+- Kho tài liệu/nhãn/báo cáo riêng theo công ty, lưu trữ/khôi phục; PVN giữ riêng làm minh họa.
+- Nhập nhiều tệp và báo lỗi từng tệp; giữ nhãn đã sửa khi nội dung và truy vấn không đổi.
+- Danh mục 15 chủ đề có nguồn và mốc kiểm tra 06/12/2026; văn bản sắp áp dụng được tách riêng.
+- BM25 mặc định; BGE-M3 encoder 1.024 chiều chạy theo yêu cầu, RRF hợp nhất với BM25.
+- Worker CPU riêng (2 luồng, batch 2, giới hạn 256 token), tiến độ, hủy, tự thoát để trả RAM.
+- Nối lại tiến độ sau tải lại trang; chỉ một lượt BGE-M3 đồng thời.
+- Lưu báo cáo hoàn tất trong SQLite, CSV/HTML có phương pháp, điểm, revision/cấu hình và hash đầu vào.
+- Chuyển trang mượt, giảm chuyển động theo cài đặt máy, sáng/tối và hiển thị điện thoại.
+
+Xác minh:
+- 61 kiểm thử đơn vị/API qua.
+- Edge: luồng doanh nghiệp, tiến độ, dừng, tải lại, cách ly công ty; không lỗi JavaScript;
+  không tràn ngang tại 1440, 390, 320 px.
+- BGE-M3 thật: 167 đoạn công khai, 15 chủ đề, 75 kết quả trong CSDL tạm.
+  Lượt dùng vector cache: 30,070 giây; peak working set worker 1.940,6 MB.
+  Đã xác nhận worker thoát sau khi xong/hủy, backend không import torch.
+- Biên bản và báo cáo mẫu công khai: artifacts/semantic/.
+- Hướng dẫn đầy đủ: HUONG_DAN_SU_DUNG.txt và README.md.
+
+Giới hạn:
+Corpus công khai vẫn là một dự thảo nội quy PVN 2020, không phải chính sách đã xác nhận hiện hành.
+Nhãn máy chưa được chuyên gia rà soát độc lập; kiểm thử vận hành không phải đánh giá độ chính xác.
+BGE-M3 chưa fine-tune; chỉ dùng dense embedding, chưa dùng sparse/multi-vector hoặc reranker.
+Danh mục pháp luật là bản dữ liệu có mốc kiểm tra, không phải nguồn cập nhật tự động toàn diện.
+Ứng dụng cục bộ chưa có xác thực/phân quyền tài khoản nhiều người dùng.
+Lượt mã hóa mới mất lâu hơn lượt dùng cache; thời gian/RAM phụ thuộc máy và nội dung.
+
+Gói ZIP chỉ gồm mã nguồn, dữ liệu công khai/mô phỏng và ví dụ công khai.
+Không gồm tài liệu công ty, SQLite cá nhân, snapshot job, vector riêng, .venv-neural hoặc trọng số.
+Máy khác cần cài môi trường neural và cache đúng revision để sử dụng BGE-M3.

@@ -1,0 +1,20 @@
+{
+  "name": "Tập kiểm tra độc lập mức lương tối thiểu vùng (trích dẫn văn bản chính thức)",
+  "version": "0.1-source-heldout",
+  "created_on": "2026-12-01",
+  "legal_change_count": 4,
+  "passage_count": 8,
+  "annotation_pair_count": 64,
+  "source_law_synthetic": false,
+  "internal_passages_synthetic": false,
+  "annotation_status": "Query-specific source-rule qrels; pending independent legal review",
+  "qrels_present": true,
+  "split": "test",
+  "group_id": "ND38-2022_to_ND74-2024",
+  "limitations": [
+    "Only four region-specific changes and eight table-row passages; this is a smoke test, not a statistically robust benchmark.",
+    "Qrels identify the new table row for verbatim queries and both old/new rows for change queries; negatives are other region rows and need independent adjudication.",
+    "Historical comparison only; this dataset is not a statement of currently applicable law.",
+    "Do not use this dataset as legal advice or as proof of production generalization."
+  ]
+}
